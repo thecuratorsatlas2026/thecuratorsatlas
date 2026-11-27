@@ -5,7 +5,7 @@
 export const SITE = {
   name: "The Curator's Atlas",
   /** Tu nombre tal como querés que aparezca en "About" y en la firma de los artículos. */
-  founderName: '[Tu nombre]',
+  founderName: 'Macarena García Bongiovanni',
   /** Email de contacto público. */
   email: 'hola@tudominio.com',
   instagram: 'https://instagram.com/',
