@@ -9,8 +9,8 @@ export const SITE = {
   /** Email de contacto público. */
   email: 'macarena.garciabongiovanni@fora.travel',
   instagram: 'https://instagram.com/',
-  /** Tu perfil de asesora en Fora (ej. https://www.foratravel.com/advisor/tu-usuario). */
-  foraProfileUrl: 'https://www.foratravel.com/',
+  /** Formulario seguro de solicitud de viaje en Fora. */
+  foraProfileUrl: 'https://secure.foratravel.com/intake/3I8SWXwspi',
   /**
    * Endpoint del formulario "Work With Me".
    * Opción simple y gratuita: crear un formulario en https://formspree.io y pegar acá su URL

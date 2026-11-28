@@ -84,7 +84,7 @@ export const ui = {
     'article.cta.text': 'I design bespoke itineraries and book hotels with exclusive Fora benefits.',
     'cta.book': 'Book a Trip',
     'cta.contact': 'Start a conversation',
-    'cta.fora': 'Book via my Fora profile',
+    'cta.fora': 'Request a trip via Fora',
     'plate.placeholder': 'Photograph forthcoming',
     'footer.about':
       'An editorial travel journal and bespoke travel consultancy. Independent advisor affiliated with Fora Travel.',
@@ -133,7 +133,7 @@ export const ui = {
     'article.cta.text': 'Diseño itinerarios a medida y reservo hoteles con beneficios exclusivos de Fora.',
     'cta.book': 'Reservar un viaje',
     'cta.contact': 'Empezar una conversación',
-    'cta.fora': 'Reservar en mi perfil de Fora',
+    'cta.fora': 'Solicitar un viaje vía Fora',
     'plate.placeholder': 'Fotografía próximamente',
     'footer.about':
       'Revista editorial de viajes y consultoría de viajes a medida. Asesora independiente afiliada a Fora Travel.',
