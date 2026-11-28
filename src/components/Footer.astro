@@ -32,7 +32,7 @@ const year = new Date().getFullYear();
       <p class="kicker">{t(lang, 'footer.contact')}</p>
       <ul>
         <li><a href={`mailto:${SITE.email}`}>{SITE.email}</a></li>
-        <li><a href={SITE.instagram} target="_blank" rel="noopener">Instagram</a></li>
+        {SITE.instagram && <li><a href={SITE.instagram} target="_blank" rel="noopener">Instagram</a></li>}
       </ul>
     </div>
   </div>

@@ -8,7 +8,8 @@ export const SITE = {
   founderName: 'Macarena García Bongiovanni',
   /** Email de contacto público. */
   email: 'macarena.garciabongiovanni@fora.travel',
-  instagram: 'https://instagram.com/',
+  /** Link completo al Instagram de la marca (ej. https://instagram.com/thecuratorsatlas). Vacío = no se muestra. */
+  instagram: '',
   /** Formulario seguro de solicitud de viaje en Fora. */
   foraProfileUrl: 'https://secure.foratravel.com/intake/3I8SWXwspi',
   /**
