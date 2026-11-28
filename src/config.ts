@@ -7,7 +7,7 @@ export const SITE = {
   /** Tu nombre tal como querés que aparezca en "About" y en la firma de los artículos. */
   founderName: 'Macarena García Bongiovanni',
   /** Email de contacto público. */
-  email: 'hola@tudominio.com',
+  email: 'macarena.garciabongiovanni@fora.travel',
   instagram: 'https://instagram.com/',
   /** Tu perfil de asesora en Fora (ej. https://www.foratravel.com/advisor/tu-usuario). */
   foraProfileUrl: 'https://www.foratravel.com/',
