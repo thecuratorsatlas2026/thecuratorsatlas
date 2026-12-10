@@ -477,7 +477,14 @@ a:hover .plate img {
   margin-top: 1.4em;
 }
 .prose p {
-  margin: 0;
+  margin-bottom: 0;
+}
+.prose > :first-child {
+  margin-top: 0;
+}
+.prose h2 + *,
+.prose h3 + * {
+  margin-top: 0.8em;
 }
 .prose > p:first-of-type::first-letter {
   font-family: var(--serif);
