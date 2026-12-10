@@ -1,6 +1,6 @@
 ---
-title: 'Patagonia, la escala del silencio'
-excerpt: 'La Patagonia no se recorre: se habita por unos días. Lagos, glaciares y estancias para viajar con tiempo y mirar sin apuro.'
+title: 'Patagonia, sin apuro'
+excerpt: 'La Patagonia no se recorre: se habita por unos días. Lagos, glaciares y estancias para viajar con tiempo y mirar con calma.'
 date: 2026-12-10
 category: destinations
 place: 'Patagonia, Argentina'

@@ -1,6 +1,6 @@
 ---
-title: 'Patagonia, the Scale of Silence'
-excerpt: 'Patagonia is not toured: it is inhabited for a few days. Lakes, glaciers and estancias for travelling with time and looking without hurry.'
+title: 'Patagonia, Unhurried'
+excerpt: 'Patagonia is not toured: it is inhabited for a few days. Lakes, glaciers and estancias for travelling with time and looking closely.'
 date: 2026-12-10
 category: destinations
 place: 'Patagonia, Argentina'
