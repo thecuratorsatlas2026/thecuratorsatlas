@@ -16,6 +16,8 @@ const journal = defineCollection({
     /** Ruta a una imagen en /public (ej. /images/palacio.jpg) o URL externa. Opcional. */
     cover: z.string().optional(),
     coverAlt: z.string().optional(),
+    /** Punto de recorte de la foto (CSS object-position), ej. '50% 75%' para bajar el encuadre. */
+    coverPosition: z.string().optional(),
     /** Crédito de la foto, ej. 'Foto: Ana Pérez · CC BY 2.0'. */
     coverCredit: z.string().optional(),
     /** Link a la página original de la foto (requerido por las licencias CC). */

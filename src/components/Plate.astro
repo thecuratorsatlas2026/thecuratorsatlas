@@ -11,16 +11,18 @@ interface Props {
   creditUrl?: string;
   /** false cuando la placa está dentro de otro link (tarjetas): el crédito va como texto. */
   linkCredit?: boolean;
+  /** Punto de recorte (CSS object-position). */
+  position?: string;
   class?: string;
   eager?: boolean;
 }
-const { src, alt = '', tone = 'sand', label, note, credit, creditUrl, linkCredit = true, class: cls = '', eager = false } = Astro.props;
+const { src, alt = '', tone = 'sand', label, note, credit, creditUrl, linkCredit = true, position, class: cls = '', eager = false } = Astro.props;
 // Las rutas locales (/images/...) llevan el prefijo del sitio; las URLs externas quedan igual.
 const url = src && src.startsWith('/') ? BASE + src : src;
 ---
 {url ? (
   <div class:list={['plate', cls]}>
-    <img src={url} alt={alt} loading={eager ? 'eager' : 'lazy'} decoding="async" />
+    <img src={url} alt={alt} style={position ? `object-position: ${position}` : undefined} loading={eager ? 'eager' : 'lazy'} decoding="async" />
     {credit && (creditUrl && linkCredit
       ? <a class="plate__credit" href={creditUrl} target="_blank" rel="noopener">{credit}</a>
       : <span class="plate__credit">{credit}</span>)}
