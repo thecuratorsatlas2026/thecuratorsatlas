@@ -3,7 +3,7 @@
  * Todo lo que tengas que personalizar (nombre, links, formulario, tarifas) está acá.
  */
 export const SITE = {
-  name: "The Curator's Atlas",
+  name: "The Route Gallery",
   /** Tu nombre tal como querés que aparezca en "About" y en la firma de los artículos. */
   founderName: 'Macarena García Bongiovanni',
   /** Email de contacto público. */
