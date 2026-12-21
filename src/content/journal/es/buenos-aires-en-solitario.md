@@ -6,9 +6,9 @@ category: destinations
 place: 'Buenos Aires, Argentina'
 translationKey: buenos-aires-en-solitario
 tone: stone
-cover: '/images/buenos-aires-diagonal-obelisco.jpg'
-coverAlt: 'Una avenida arbolada del centro porteño con el Obelisco al fondo, entre edificios de principios del siglo XX'
-coverPosition: '50% 45%'
+cover: '/images/buenos-aires-en-solitario-macarena.jpg'
+coverAlt: 'Macarena sonríe apoyada en la baranda de un puente peatonal sobre la avenida Figueroa Alcorta, con la Facultad de Derecho y la Floralis Genérica al fondo'
+coverPosition: '50% 35%'
 ---
 
 Viajar en solitario a ciertas ciudades es un acto de logística; hacerlo a Buenos Aires es un ejercicio de libertad. Pocas capitales resultan tan generosas con quien camina sin compañía y sin reloj: acá nadie interrumpe una lectura larga en un café notable, sentarse a comer en la barra de un restaurante no despierta extrañeza y cada barrio ofrece una escala distinta para perderse con elegancia.
@@ -50,6 +50,8 @@ Para entender la ambición monumental de Buenos Aires de principios del siglo XX
 ### 5. El horizonte abierto en Puerto Madero: el ícono de los años 90
 
 Después de la densidad histórica del centro y San Telmo, cruzar hacia Puerto Madero funciona como un respiro de aire, agua y escala contemporánea. Su fisonomía actual nació como el gran ícono urbano de la Argentina de los años 90: una reconversión portuaria ambiciosa que devolvió a Buenos Aires su frente al río y transformó los antiguos depósitos de ladrillo a la vista —herencia de fines del siglo XIX— en el emblema de una época de apertura, torres de vidrio y arquitectura de firma.
+
+![Macarena en la cubierta de la Fragata Sarmiento, amarrada en Puerto Madero, con los antiguos depósitos de ladrillo de fondo](/images/puerto-madero-fragata-macarena.jpg)
 
 Para quien viaja en solitario, caminar por los diques al caer la tarde resulta tan sereno como seguro: el paso obligado por el Puente de la Mujer de Santiago Calatrava, las pasarelas despejadas y la perspectiva limpia de la ciudad reflejada en el agua muestran la cara más luminosa y cosmopolita de la capital. Si el cuerpo pide aún más silencio, a pocos pasos se abre la Reserva Ecológica Costanera Sur, un refugio verde donde el rumor de las avenidas desaparece por completo.
 

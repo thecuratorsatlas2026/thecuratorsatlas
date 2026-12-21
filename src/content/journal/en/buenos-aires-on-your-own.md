@@ -6,9 +6,9 @@ category: destinations
 place: 'Buenos Aires, Argentina'
 translationKey: buenos-aires-en-solitario
 tone: stone
-cover: '/images/buenos-aires-diagonal-obelisco.jpg'
-coverAlt: 'A tree-lined avenue in downtown Buenos Aires with the Obelisk in the distance, between early twentieth-century buildings'
-coverPosition: '50% 45%'
+cover: '/images/buenos-aires-en-solitario-macarena.jpg'
+coverAlt: 'Macarena smiling on a pedestrian bridge over Avenida Figueroa Alcorta, with the Faculty of Law and the Floralis Genérica sculpture behind her'
+coverPosition: '50% 35%'
 ---
 
 Travelling alone to some cities is an exercise in logistics; travelling alone to Buenos Aires is an exercise in freedom. Few capitals are as generous to those who walk without company and without a clock: here nobody interrupts a long read in a historic café, eating at a restaurant counter raises no eyebrows, and every neighbourhood offers a different scale in which to get lost with elegance.
@@ -50,6 +50,8 @@ To understand the monumental ambition of early twentieth-century Buenos Aires �
 ### 5. The open horizon of Puerto Madero: the icon of the 1990s
 
 After the historic density of downtown and San Telmo, crossing to Puerto Madero feels like a breath of air, water and contemporary scale. Its current look was born as Argentina's great urban icon of the 1990s: an ambitious port conversion that gave Buenos Aires back its riverfront and turned the old exposed-brick warehouses —a legacy of the late nineteenth century— into the emblem of an era of openness, glass towers and signature architecture.
+
+![Macarena on the deck of the Fragata Sarmiento, moored in Puerto Madero, with the old brick warehouses behind](/images/puerto-madero-fragata-macarena.jpg)
 
 For solo travellers, walking along the docks at dusk is as serene as it is safe: the obligatory crossing of Santiago Calatrava's Puente de la Mujer, the open walkways and the clean reflection of the city on the water show the capital at its brightest and most cosmopolitan. If you crave even more quiet, the Costanera Sur Ecological Reserve opens just steps away, a green refuge where the noise of the avenues disappears completely.
 
