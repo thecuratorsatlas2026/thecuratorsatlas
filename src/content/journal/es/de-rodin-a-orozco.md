@@ -1,5 +1,5 @@
 ---
-title: 'México, un país que se lee en sus muros'
+title: 'De Rodin a Orozco: un viaje de arte por México'
 excerpt: 'Del Museo Soumaya en Ciudad de México a los murales de Orozco en Guadalajara: un recorrido por el arte que explica a un país.'
 date: 2026-12-23
 category: culture

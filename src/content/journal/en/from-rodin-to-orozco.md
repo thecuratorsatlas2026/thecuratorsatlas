@@ -1,5 +1,5 @@
 ---
-title: 'Mexico, a country written on its walls'
+title: 'From Rodin to Orozco: an art journey through Mexico'
 excerpt: 'From the Museo Soumaya in Mexico City to Orozco''s murals in Guadalajara: a journey through the art that explains a country.'
 date: 2026-12-23
 category: culture
