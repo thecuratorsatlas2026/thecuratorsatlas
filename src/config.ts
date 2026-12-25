@@ -19,7 +19,7 @@ export const SITE = {
    * Opción simple y gratuita: crear un formulario en https://formspree.io y pegar acá su URL
    * (ej. https://formspree.io/f/abcdwxyz). Si queda vacío, el formulario abre un email prellenado.
    */
-  formEndpoint: '',
+  formEndpoint: 'https://formspree.io/f/xqpbwpep',
 };
 
 /**
