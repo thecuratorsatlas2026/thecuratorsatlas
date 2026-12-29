@@ -25,6 +25,8 @@ On a trip designed to slow down, where you stay shapes much of the experience. T
 
 In Villa General Belgrano, Böden offers a refined, contemporary kind of disconnection. Its architecture sits quietly within the hills, and its spa, heated pool and massage menu invite you to spend whole afternoons without checking the time. It is the ideal base for travelers who value silence and design but like having good restaurants a few minutes away.
 
+![Böden terrace with a wooden deck overlooking the pool, green lawns and the Calamuchita hills under a clear sky](/images/boden-pileta-sierras.jpg)
+
 ### Molvento
 
 On Route 5, facing Lake Los Molinos, Molvento takes the idea of a retreat one step further. Surrounded by pine forest, lavender fields and its own vineyard, it offers a water circuit, an indoor heated pool with lake views, a sauna and massages for complete immersion. Here the car can stay parked from day one: walking among aromatic herbs, reading by the water and dining on site are enough to fill the whole weekend.

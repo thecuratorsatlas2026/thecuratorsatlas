@@ -25,6 +25,8 @@ En un viaje pensado para bajar revoluciones, el alojamiento define buena parte d
 
 En Villa General Belgrano, Böden propone una desconexión cuidada, contemporánea y estética. Su arquitectura dialoga con el paisaje serrano sin estridencias, y su spa, su piscina climatizada y su carta de masajes invitan a pasar horas enteras sin mirar el reloj. Es la base ideal para quienes valoran el silencio y el diseño, pero disfrutan de tener buena gastronomía a pocos minutos.
 
+![Terraza de Böden con deck de madera y vista a la pileta, el parque verde y las sierras de Calamuchita bajo un cielo despejado](/images/boden-pileta-sierras.jpg)
+
 ### Molvento
 
 Sobre la Ruta 5 y frente al Lago Los Molinos, Molvento lleva la idea de refugio un paso más allá. Rodeado de bosques de pinos, campos de lavanda y viñedo propio, ofrece circuito de aguas, piscina cubierta climatizada con vista al lago, sauna y masajes para una inmersión total. Aquí el auto puede quedar estacionado desde el primer día: caminar entre aromáticas, leer frente al agua y comer dentro del predio alcanza para sostener todo el fin de semana.
