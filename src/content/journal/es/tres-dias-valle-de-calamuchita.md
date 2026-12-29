@@ -7,7 +7,7 @@ place: 'Valle de Calamuchita, Córdoba'
 translationKey: calamuchita-tres-dias
 tone: olive
 cover: '/images/calamuchita-pileta-lago.jpg'
-coverAlt: 'Pileta infinita que refleja el cielo, con pinos altos en silueta y el lago de fondo bajo un cielo de nubes, en el Valle de Calamuchita'
+coverAlt: 'Pileta infinita de Molvento que refleja el cielo, con pinos altos en silueta y el Lago Los Molinos de fondo bajo un cielo de nubes'
 coverPosition: '50% 45%'
 ---
 

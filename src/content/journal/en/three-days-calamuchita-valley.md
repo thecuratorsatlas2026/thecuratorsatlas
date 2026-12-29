@@ -7,7 +7,7 @@ place: 'Calamuchita Valley, Córdoba'
 translationKey: calamuchita-tres-dias
 tone: olive
 cover: '/images/calamuchita-pileta-lago.jpg'
-coverAlt: 'Infinity pool reflecting the sky, with tall pines in silhouette and the lake beyond under a cloudy sky, in the Calamuchita Valley'
+coverAlt: 'The infinity pool at Molvento reflecting the sky, with tall pines in silhouette and Lake Los Molinos beyond under a cloudy sky'
 coverPosition: '50% 45%'
 ---
 
