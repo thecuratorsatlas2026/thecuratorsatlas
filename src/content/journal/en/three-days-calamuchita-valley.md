@@ -31,8 +31,6 @@ In Villa General Belgrano, Böden offers a refined, contemporary kind of disconn
 
 On Route 5, facing Lake Los Molinos, Molvento takes the idea of a retreat one step further. Surrounded by pine forest, lavender fields and its own vineyard, it offers a water circuit, an indoor heated pool with lake views, a sauna and massages for complete immersion. Here the car can stay parked from day one: walking among aromatic herbs, reading by the water and dining on site are enough to fill the whole weekend.
 
-![Macarena in a black beret, scarf and coat walks along a path among tall pines, with wooden buildings and lit windows behind her on a winter afternoon](/images/calamuchita-invierno-pinos-macarena.jpg)
-
 ## The itinerary: a gradual slowdown
 
 ### Day 1 | Letting go of momentum
@@ -78,5 +76,7 @@ Before heading home, the itinerary offers two equally good paths:
 - **Fewer options, a better trip.** Choosing just one winery and one sparkling-wine house per stay avoids decision fatigue. Squeezing two visits into the same afternoon breaks the calm this route is built on.
 - **Book before you leave, let go when you arrive.** Spa and massage slots, as well as tastings at Bodega Furfaro and Sineres, require reservations. Sorting them out in advance is what lets you forget about your phone once you are in Calamuchita.
 - **Protect the blank spaces.** If on the second day your body asks to stay by the pool instead of going out for lunch, the itinerary has done its job.
+
+![Macarena in the Calamuchita Valley in two seasons: on the left in winter, in a black beret, scarf and coat among the pines; on the right in summer, sitting by the pool with the hills behind](/images/calamuchita-winter-and-summer.jpg)
 
 Would you like a tailor-made getaway to the Calamuchita Valley, with curated stays and an unhurried schedule? [Get in touch](/en/work-with-me/) and we will design it together.

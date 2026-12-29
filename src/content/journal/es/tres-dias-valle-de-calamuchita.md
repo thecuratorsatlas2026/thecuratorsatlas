@@ -31,8 +31,6 @@ En Villa General Belgrano, Böden propone una desconexión cuidada, contemporán
 
 Sobre la Ruta 5 y frente al Lago Los Molinos, Molvento lleva la idea de refugio un paso más allá. Rodeado de bosques de pinos, campos de lavanda y viñedo propio, ofrece circuito de aguas, piscina cubierta climatizada con vista al lago, sauna y masajes para una inmersión total. Aquí el auto puede quedar estacionado desde el primer día: caminar entre aromáticas, leer frente al agua y comer dentro del predio alcanza para sostener todo el fin de semana.
 
-![Macarena con boina, bufanda y saco negros camina por un sendero entre pinos altos, con edificios de madera y ventanales iluminados al fondo, en una tarde de invierno](/images/calamuchita-invierno-pinos-macarena.jpg)
-
 ## El itinerario: una curva de desaceleración
 
 ### Día 1 | Soltar la inercia
@@ -78,5 +76,7 @@ Antes de emprender el regreso, el itinerario se abre en dos caminos igual de vá
 - **Menos opciones, mejor viaje.** Elegir una sola bodega y una sola champañera por estadía evita la fatiga de decidir. Sumar dos visitas en la misma tarde rompe la calma que propone la ruta.
 - **Reservar antes de salir, soltar al llegar.** Los turnos de spa y masajes, y las degustaciones en Bodega Furfaro y Sineres, requieren reserva. Dejarlo resuelto antes del viaje es lo que permite, una vez en Calamuchita, olvidarse del teléfono.
 - **Defender los espacios en blanco.** Si el segundo día el cuerpo pide quedarse en la piscina en lugar de salir a almorzar, el itinerario cumplió su propósito.
+
+![Macarena en el Valle de Calamuchita en dos estaciones: a la izquierda en invierno, con boina, bufanda y saco negros entre pinos; a la derecha en verano, sentada junto a la pileta con las sierras de fondo](/images/calamuchita-invierno-y-verano.jpg)
 
 ¿Querés una escapada a medida por el Valle de Calamuchita, con alojamiento curado y una agenda sin apuro? [Escribime](/es/work-with-me/) y la diseñamos juntos.
