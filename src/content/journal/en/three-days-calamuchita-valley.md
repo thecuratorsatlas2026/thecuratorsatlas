@@ -43,7 +43,7 @@ In the afternoon, once at the hotel, the rule is simple: plan nothing else. No o
 
 For dinner, comfort comes first. Eating at the hotel, or somewhere quiet in Villa General Belgrano, avoids unnecessary driving and protects the calm you gained during the afternoon.
 
-![A pedestrian passage in Villa General Belgrano, with stone, brick and timber façades, café tables under the eaves and pines beyond on a sunny day](/images/villa-general-belgrano-pasaje.jpg)
+![The civic centre of Villa General Belgrano, with its brick clock tower, Alpine-style building and cobbled square under a clear sky](/images/villa-general-belgrano-centro-civico.jpg)
 
 ### Day 2 | Inhabiting the pause
 
