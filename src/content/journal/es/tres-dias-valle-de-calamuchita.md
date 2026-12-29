@@ -43,6 +43,8 @@ Por la tarde, ya en el hotel, la consigna es simple: no planear nada más. Sin s
 
 Para la noche, manda la comodidad. Cenar en el hotel, o en algún lugar tranquilo de Villa General Belgrano, evita traslados innecesarios y protege el descanso ganado durante la tarde.
 
+![Pasaje peatonal de Villa General Belgrano, con piedra, ladrillo y madera, mesas de café bajo los aleros y pinos al fondo en un día de sol](/images/villa-general-belgrano-pasaje.jpg)
+
 ### Día 2 | Habitar la pausa
 
 El corazón del viaje: sin despertador, con el cuerpo como protagonista y una tarde dedicada a las burbujas serranas.
