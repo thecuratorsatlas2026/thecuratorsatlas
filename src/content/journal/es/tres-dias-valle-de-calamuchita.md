@@ -81,4 +81,4 @@ Antes de emprender el regreso, el itinerario se abre en dos caminos igual de vá
 
 ![Macarena en el Valle de Calamuchita en dos estaciones: a la izquierda en invierno, con boina, bufanda y saco negros entre pinos; a la derecha en verano, sentada junto a la pileta con las sierras de fondo](/images/calamuchita-invierno-y-verano.jpg)
 
-¿Querés una escapada a medida por el Valle de Calamuchita, con alojamiento curado y una agenda sin apuro? [Escribime](/es/work-with-me/) y la diseñamos juntos.
+¿Querés una escapada a medida por el Valle de Calamuchita, con alojamiento elegido con criterio y una agenda sin apuro? [Escribime](/es/work-with-me/) y la diseñamos juntos.

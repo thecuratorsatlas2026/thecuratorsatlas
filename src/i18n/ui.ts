@@ -98,7 +98,7 @@ export const ui = {
   es: {
     'nav.journal': 'Journal',
     'nav.about': 'Sobre mí',
-    'nav.journeys': 'Viajes Curados',
+    'nav.journeys': 'Viajes de Autor',
     'nav.work': 'Trabajemos juntos',
     'nav.menu': 'Menú',
     'nav.close': 'Cerrar',
@@ -112,9 +112,9 @@ export const ui = {
     'home.cta.plan': 'Planear un viaje',
     'home.latest': 'Lo último del Journal',
     'home.sections': 'Leer por sección',
-    'home.services.kicker': 'Viajes Curados',
+    'home.services.kicker': 'Viajes de Autor',
     'home.services.title': 'Dos formas de viajar con intención',
-    'home.inbound.title': 'Sudamérica Curada',
+    'home.inbound.title': 'Sudamérica de Autor',
     'home.inbound.text':
       'Para viajeros extranjeros que buscan puertas cerradas abiertas: visitas privadas a talleres, estancias de diseño y la Buenos Aires que rara vez aparece en las guías.',
     'home.outbound.title': 'Itinerarios a Medida',

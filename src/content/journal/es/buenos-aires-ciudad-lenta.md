@@ -39,4 +39,4 @@ Conviene reservar las caminatas largas para las primeras horas del día, dejar e
 
 ## El prólogo de un viaje más amplio
 
-Para quien llega desde el exterior, Buenos Aires es la puerta de entrada natural antes de partir hacia las estancias de la pampa húmeda, los viñedos de Mendoza o los paisajes del sur. Tres o cuatro noches bien curadas alcanzan para capturar su pulso cultural sin caer en el agotamiento.
+Para quien llega desde el exterior, Buenos Aires es la puerta de entrada natural antes de partir hacia las estancias de la pampa húmeda, los viñedos de Mendoza o los paisajes del sur. Tres o cuatro noches bien elegidas alcanzan para capturar su pulso cultural sin caer en el agotamiento.
