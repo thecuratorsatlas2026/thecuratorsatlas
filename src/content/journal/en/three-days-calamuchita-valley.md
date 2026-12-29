@@ -25,7 +25,7 @@ On a trip designed to slow down, where you stay shapes much of the experience. T
 
 In Villa General Belgrano, Böden offers a refined, contemporary kind of disconnection. Its architecture sits quietly within the hills, and its spa, heated pool and massage menu invite you to spend whole afternoons without checking the time. It is the ideal base for travelers who value silence and design but like having good restaurants a few minutes away.
 
-![Böden terrace with a wooden deck overlooking the pool, green lawns and the Calamuchita hills under a clear sky](/images/boden-pileta-sierras.jpg)
+![View over Böden: a stepped pool, a patio with a fire pit, green lawns and the large lagoon-style pool lined with loungers, with the Calamuchita hills beyond](/images/boden-pileta-sierras.jpg)
 
 ### Molvento
 
