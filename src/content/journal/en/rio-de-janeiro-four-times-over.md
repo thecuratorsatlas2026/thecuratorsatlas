@@ -29,8 +29,6 @@ If one thing defines Rio, it is the way the whole city pauses to watch the sun g
 
 When the sun sets, Rio changes its pulse. **Lapa** is the heart of carioca nightlife: bars with live samba, *chorinho* spilling onto the sidewalks and an energy you can feel in the street. The white, illuminated Arches of Lapa mark the meeting point. Before the night begins, climb the **Selarón Steps**, the staircase covered in colorful tiles that artist Jorge Selarón turned into one of the most photographed works in the city.
 
-![Macarena sitting on the Selarón Steps, surrounded by red, yellow, green and blue tiles](/images/rio-escadaria-selaron-macarena.jpg)
-
 ## Architecture: the Museum of Tomorrow
 
 If you admire the work of **Santiago Calatrava**, the **Museu do Amanhã** is unmissable. Opened in 2015 on Praça Mauá, facing Guanabara Bay, the building seems like a living structure reaching out over the water, its finned roof echoing the organic forms that define the Valencian architect's work. Inside, the museum explores science, sustainability and the future of the planet, but the real experience begins outside: walking around the building, watching it reflected in the pools and seeing how it transformed the city's port district.
@@ -50,6 +48,8 @@ Rio can be visited year-round, but there are two moments when the entire city be
 **Barra da Tijuca** is the perfect counterpoint: long, wide beaches, a calmer pace and a more modern city. Ideal for a beach day away from the crowds.
 
 And for first-time visitors, some classics never fail. **Sugarloaf Mountain** is best at sunset. For **Christ the Redeemer**, go early in the morning, through Tijuca Forest, before the clouds and the crowds arrive.
+
+![Macarena smiling in sunglasses at the Corcovado lookout, with Rodrigo de Freitas Lagoon, the South Zone and the ocean behind her](/images/rio-corcovado-macarena.jpg)
 
 ![Christ the Redeemer seen from below, arms open against a cloudy sky](/images/rio-cristo-redentor.jpg)
 

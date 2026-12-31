@@ -29,8 +29,6 @@ Si hay algo que define a Río, es la manera en que la ciudad entera se detiene a
 
 Cuando cae el sol, Río cambia de pulso. **Lapa** es el corazón de la noche carioca: bares con samba en vivo, chorinho en las veredas y una energía que se siente en la calle. Los Arcos de Lapa, blancos e iluminados, marcan el punto de encuentro. Antes de que empiece la noche, vale la pena subir la **Escadaria Selarón**, la escalera cubierta de azulejos de colores que el artista Jorge Selarón convirtió en una de las obras más fotografiadas de la ciudad.
 
-![Macarena sentada en la Escadaria Selarón, entre azulejos rojos, amarillos, verdes y azules](/images/rio-escadaria-selaron-macarena.jpg)
-
 ## Arquitectura: el Museu do Amanhã
 
 Si te gusta la obra de **Santiago Calatrava**, el **Museu do Amanhã** es imperdible. Inaugurado en 2015 en la Praça Mauá, frente a la Bahía de Guanabara, el edificio parece una estructura viva que se proyecta sobre el agua, con un techo de aletas que recuerda las formas orgánicas que caracterizan al arquitecto valenciano. Adentro, el museo propone un recorrido sobre la ciencia, la sustentabilidad y el futuro del planeta, pero la verdadera experiencia empieza afuera: caminar alrededor del edificio, verlo reflejarse en los espejos de agua y entender cómo transformó la zona portuaria de la ciudad.
@@ -50,6 +48,8 @@ Río se puede visitar todo el año, pero hay dos momentos en que la ciudad enter
 **Barra da Tijuca** es el contrapunto perfecto: playas largas y anchas, un ritmo más tranquilo y una ciudad más moderna. Ideal para un día de playa lejos de las multitudes.
 
 Y para quien visita Río por primera vez, hay clásicos que no fallan. El **Pão de Açúcar** se disfruta mejor al atardecer. Al **Cristo Redentor** conviene subir temprano a la mañana, atravesando el Bosque de Tijuca, antes de que lleguen las nubes y la gente.
+
+![Macarena sonríe con anteojos de sol en el mirador del Corcovado, con la Laguna Rodrigo de Freitas, los barrios de la Zona Sur y el mar de fondo](/images/rio-corcovado-macarena.jpg)
 
 ![El Cristo Redentor visto desde abajo, con los brazos abiertos contra un cielo nublado](/images/rio-cristo-redentor.jpg)
 
